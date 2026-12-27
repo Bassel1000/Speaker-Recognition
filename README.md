@@ -10,8 +10,6 @@
 
 ![Python](https://img.shields.io/badge/Python-Audio%20ML-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=python)
 ![Signal](https://img.shields.io/badge/Signal-MFCC%20%26%20DSP-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=scikitlearn)
-[![Portfolio](https://img.shields.io/badge/Portfolio-bassel1000.github.io-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=google-chrome)](https://bassel1000.github.io/)
-
 <br />
 
 <picture>
@@ -176,12 +174,10 @@ This project uses the following open-source libraries:
 
 <div align="center">
 
-<a href="https://bassel1000.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg" />
-    <img alt="Crafted in Egypt · bassel1000.github.io" src="./.github/assets/footer-dark.svg" width="100%" />
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg?v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg?v=4" />
+    <img alt="Crafted in Egypt" src="./.github/assets/footer-dark.svg?v=4" width="100%" />
   </picture>
-</a>
 
 </div>
